@@ -470,6 +470,14 @@ section:nth-child(even) {
     border-bottom-color: var(--color-accent);
 }
 
+.paper .paper-overview {
+    font-size: 0.9rem;
+    font-style: italic;
+    color: var(--color-text-secondary);
+    line-height: 1.6;
+    margin-bottom: 0.6rem;
+}
+
 .paper .venue {
     font-size: 0.9rem;
     margin-bottom: 0.6rem;
