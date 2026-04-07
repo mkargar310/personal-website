@@ -538,23 +538,27 @@ section:nth-child(even) {
     display: inline;
     background: none;
     border: none;
+    border-bottom: 1px dotted var(--color-text-muted);
     padding: 0;
-    font-family: var(--font-serif);
-    font-size: 0.85rem;
+    font-family: var(--font-sans);
+    font-size: 0.75rem;
     font-weight: 400;
-    color: var(--color-accent);
+    letter-spacing: 0.02em;
+    color: var(--color-text-muted);
     cursor: pointer;
-    transition: color var(--transition-fast);
+    transition: all var(--transition-fast);
     vertical-align: baseline;
-    margin-left: 0.4rem;
+    margin-left: 0.5rem;
 }
 
 .abstract-toggle:hover {
-    color: var(--color-accent-hover);
+    color: var(--color-accent);
+    border-bottom-color: var(--color-accent);
 }
 
 .abstract-toggle.active {
-    color: var(--color-accent-hover);
+    color: var(--color-accent);
+    border-bottom-color: var(--color-accent);
 }
 
 .abstract-content {
