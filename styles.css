@@ -114,12 +114,13 @@ h2::after {
 
 h3 {
     font-family: var(--font-sans);
-    font-size: 0.95rem;
+    font-size: 1.1rem;
     font-weight: 500;
     margin-bottom: 1.5rem;
     color: var(--color-text-muted);
-    text-transform: uppercase;
-    letter-spacing: 0.1em;
+    font-variant: small-caps;
+    text-transform: lowercase;
+    letter-spacing: 0.06em;
 }
 
 h4 {
