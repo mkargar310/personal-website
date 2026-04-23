@@ -87,7 +87,7 @@
             <div class="container">
                 <h2>Research</h2>
 
-                <div class="research-category">
+                <div class="research-category descending">
                     <h3>Published and Forthcoming Papers</h3>
 
                     <article class="paper">
@@ -477,6 +477,12 @@
             } else {
                 navbar.classList.remove('scrolled');
             }
+        });
+
+        // Set starting counter for descending-numbered research categories
+        document.querySelectorAll('.research-category.descending').forEach(cat => {
+            const count = cat.querySelectorAll('.paper').length;
+            cat.style.setProperty('--paper-start', count + 1);
         });
 
         // Toggle abstract visibility

@@ -427,6 +427,14 @@ section:nth-child(even) {
     padding-left: 2.25rem;
 }
 
+.research-category.descending {
+    counter-reset: paper var(--paper-start, 9);
+}
+
+.research-category.descending .paper {
+    counter-increment: paper -1;
+}
+
 .paper::before {
     content: counter(paper) ".";
     position: absolute;
