@@ -412,7 +412,6 @@ section:nth-child(even) {
 /* Research Section */
 .research-category {
     margin-bottom: 3.5rem;
-    counter-reset: paper;
 }
 
 .research-category:last-child {
@@ -420,54 +419,33 @@ section:nth-child(even) {
 }
 
 .paper {
-    padding: 1.5rem 0;
-    border-bottom: 1px solid var(--color-border-light);
-    counter-increment: paper;
-    position: relative;
-    padding-left: 2.25rem;
-}
-
-.research-category.descending {
-    counter-reset: paper var(--paper-start, 9);
-}
-
-.research-category.descending .paper {
-    counter-increment: paper -1;
-}
-
-.paper::before {
-    content: counter(paper) ".";
-    position: absolute;
-    left: 0;
-    top: 1.5rem;
-    font-family: var(--font-serif);
-    font-size: 0.9rem;
-    font-weight: 400;
-    color: var(--color-text-muted);
-    line-height: 1.75;
-    width: 1.75rem;
-}
-
-.paper:first-child::before {
-    top: 0;
-}
-
-.paper:first-child {
-    padding-top: 0;
+    background: var(--color-bg-card);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    padding: 1.75rem 1.875rem;
+    margin-bottom: 1rem;
+    box-shadow: var(--shadow-xs);
+    display: flex;
+    flex-direction: column;
+    transition: box-shadow var(--transition), border-color var(--transition);
 }
 
 .paper:last-child {
-    border-bottom: none;
-    padding-bottom: 0;
+    margin-bottom: 0;
+}
+
+.paper:hover {
+    box-shadow: var(--shadow-sm);
+    border-color: var(--color-text-muted);
 }
 
 .paper h4 {
     font-family: var(--font-serif);
-    font-size: 1.1rem;
-    font-weight: 600;
+    font-size: 1.2rem;
+    font-weight: 500;
     color: var(--color-text);
-    margin-bottom: 0.4rem;
-    line-height: 1.45;
+    margin-bottom: 0.5rem;
+    line-height: 1.4;
 }
 
 .paper h4 a {
@@ -510,14 +488,20 @@ section:nth-child(even) {
 }
 
 .paper .venue {
-    font-size: 0.9rem;
-    margin-bottom: 0.6rem;
+    order: -1;
+    font-family: var(--font-sans);
+    font-size: 0.72rem;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    font-weight: 600;
+    color: var(--color-text-muted);
+    margin-bottom: 0.9rem;
 }
 
 .paper .venue em {
     font-style: normal;
     color: var(--color-text-secondary);
-    font-weight: 500;
+    font-weight: 700;
 }
 
 .paper .conferences {
@@ -901,17 +885,12 @@ footer p {
         padding: 4rem 0;
     }
 
-    .paper h4 {
-        font-size: 1rem;
-    }
-
     .paper {
-        padding-left: 1.75rem;
+        padding: 1.25rem 1.25rem;
     }
 
-    .paper::before {
-        font-size: 0.85rem;
-        width: 1.5rem;
+    .paper h4 {
+        font-size: 1.05rem;
     }
 
     .paper-links {
