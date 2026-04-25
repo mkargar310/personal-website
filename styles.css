@@ -282,7 +282,7 @@ strong {
 
 /* Hero Section */
 .hero {
-    padding: 140px 0 100px;
+    padding: 140px 0 60px;
     background: var(--color-bg);
 }
 
@@ -403,6 +403,10 @@ strong {
 /* Main Content Sections */
 section {
     padding: 5rem 0;
+}
+
+main > section:first-child {
+    padding-top: 3rem;
 }
 
 section:nth-child(even) {
