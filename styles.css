@@ -643,17 +643,20 @@ section:nth-child(even) {
 
 .discussion-link {
     display: inline-block;
-    padding: 0.3rem 0.75rem;
-    background: var(--color-primary);
+    padding: 0.3rem 0.7rem;
+    background: var(--color-bg);
+    border: 1px solid var(--color-border);
     border-radius: var(--radius-sm);
     font-size: 0.75rem;
     font-weight: 500;
-    color: var(--color-bg) !important;
+    color: var(--color-text-muted);
     transition: all var(--transition-fast);
 }
 
 .discussion-link:hover {
-    opacity: 0.9;
+    background: var(--color-accent);
+    border-color: var(--color-accent);
+    color: #fff !important;
 }
 
 /* Teaching Section */
